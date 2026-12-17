@@ -1,0 +1,267 @@
+departamento,region,anio_agricola,anio,tipo_superficie,superficie_ha,capital,latitud,longitud
+Montevideo,Metropolitana,2018/19,2019,Campo natural,2232,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2018/19,2019,Mejoramientos forrajeros,855,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2019/20,2020,Campo natural,2017,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2019/20,2020,Mejoramientos forrajeros,679,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2020/21,2021,Campo natural,2315,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2020/21,2021,Mejoramientos forrajeros,471,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2021/22,2022,Campo natural,2308,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2021/22,2022,Mejoramientos forrajeros,484,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2022/23,2023,Campo natural,2199,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2022/23,2023,Mejoramientos forrajeros,550,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2023/24,2024,Campo natural,2335,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2023/24,2024,Mejoramientos forrajeros,450,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2024/25,2025,Campo natural,2328,Montevideo,-34.8732,-56.1999
+Montevideo,Metropolitana,2024/25,2025,Mejoramientos forrajeros,430,Montevideo,-34.8732,-56.1999
+Canelones,Metropolitana,2018/19,2019,Campo natural,166139,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2018/19,2019,Mejoramientos forrajeros,87545,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2019/20,2020,Campo natural,152794,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2019/20,2020,Mejoramientos forrajeros,92831,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2020/21,2021,Campo natural,159728,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2020/21,2021,Mejoramientos forrajeros,94944,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2021/22,2022,Campo natural,156523,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2021/22,2022,Mejoramientos forrajeros,93800,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2022/23,2023,Campo natural,148096,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2022/23,2023,Mejoramientos forrajeros,95642,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2023/24,2024,Campo natural,147802,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2023/24,2024,Mejoramientos forrajeros,90165,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2024/25,2025,Campo natural,146142,Canelones,-34.5239,-56.2801
+Canelones,Metropolitana,2024/25,2025,Mejoramientos forrajeros,91950,Canelones,-34.5239,-56.2801
+San José,Metropolitana,2018/19,2019,Campo natural,159743,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2018/19,2019,Mejoramientos forrajeros,190201,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2019/20,2020,Campo natural,162825,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2019/20,2020,Mejoramientos forrajeros,193867,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2020/21,2021,Campo natural,157853,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2020/21,2021,Mejoramientos forrajeros,198349,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2021/22,2022,Campo natural,151229,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2021/22,2022,Mejoramientos forrajeros,190944,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2022/23,2023,Campo natural,147643,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2022/23,2023,Mejoramientos forrajeros,189146,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2023/24,2024,Campo natural,149652,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2023/24,2024,Mejoramientos forrajeros,177798,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2024/25,2025,Campo natural,139924,San José de Mayo,-34.3385,-56.7124
+San José,Metropolitana,2024/25,2025,Mejoramientos forrajeros,180844,San José de Mayo,-34.3385,-56.7124
+Colonia,Litoral,2018/19,2019,Campo natural,149984,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2018/19,2019,Mejoramientos forrajeros,225838,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2019/20,2020,Campo natural,144625,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2019/20,2020,Mejoramientos forrajeros,232417,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2020/21,2021,Campo natural,142398,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2020/21,2021,Mejoramientos forrajeros,238144,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2021/22,2022,Campo natural,136608,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2021/22,2022,Mejoramientos forrajeros,232066,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2022/23,2023,Campo natural,133346,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2022/23,2023,Mejoramientos forrajeros,226854,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2023/24,2024,Campo natural,133292,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2023/24,2024,Mejoramientos forrajeros,218128,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2024/25,2025,Campo natural,131950,Colonia del Sacramento,-34.4686,-57.8439
+Colonia,Litoral,2024/25,2025,Mejoramientos forrajeros,210136,Colonia del Sacramento,-34.4686,-57.8439
+Soriano,Litoral,2018/19,2019,Campo natural,298379,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2018/19,2019,Mejoramientos forrajeros,214671,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2019/20,2020,Campo natural,293250,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2019/20,2020,Mejoramientos forrajeros,218842,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2020/21,2021,Campo natural,286231,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2020/21,2021,Mejoramientos forrajeros,217889,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2021/22,2022,Campo natural,286861,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2021/22,2022,Mejoramientos forrajeros,213084,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2022/23,2023,Campo natural,275951,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2022/23,2023,Mejoramientos forrajeros,210309,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2023/24,2024,Campo natural,284316,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2023/24,2024,Mejoramientos forrajeros,197185,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2024/25,2025,Campo natural,292023,Mercedes,-33.2504,-58.0307
+Soriano,Litoral,2024/25,2025,Mejoramientos forrajeros,187928,Mercedes,-33.2504,-58.0307
+Río Negro,Litoral,2018/19,2019,Campo natural,470972,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2018/19,2019,Mejoramientos forrajeros,156260,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2019/20,2020,Campo natural,463893,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2019/20,2020,Mejoramientos forrajeros,160954,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2020/21,2021,Campo natural,459318,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2020/21,2021,Mejoramientos forrajeros,157339,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2021/22,2022,Campo natural,454480,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2021/22,2022,Mejoramientos forrajeros,160105,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2022/23,2023,Campo natural,443325,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2022/23,2023,Mejoramientos forrajeros,158368,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2023/24,2024,Campo natural,451874,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2023/24,2024,Mejoramientos forrajeros,155064,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2024/25,2025,Campo natural,451349,Fray Bentos,-33.1214,-58.3052
+Río Negro,Litoral,2024/25,2025,Mejoramientos forrajeros,147248,Fray Bentos,-33.1214,-58.3052
+Paysandú,Litoral,2018/19,2019,Campo natural,989937,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2018/19,2019,Mejoramientos forrajeros,157176,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2019/20,2020,Campo natural,986079,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2019/20,2020,Mejoramientos forrajeros,164231,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2020/21,2021,Campo natural,1021500,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2020/21,2021,Mejoramientos forrajeros,164342,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2021/22,2022,Campo natural,1003717,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2021/22,2022,Mejoramientos forrajeros,160367,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2022/23,2023,Campo natural,980403,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2022/23,2023,Mejoramientos forrajeros,161978,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2023/24,2024,Campo natural,995907,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2023/24,2024,Mejoramientos forrajeros,149780,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2024/25,2025,Campo natural,1000228,Paysandú,-32.3175,-58.0792
+Paysandú,Litoral,2024/25,2025,Mejoramientos forrajeros,147893,Paysandú,-32.3175,-58.0792
+Salto,Litoral,2018/19,2019,Campo natural,1272620,Salto,-31.3883,-57.9526
+Salto,Litoral,2018/19,2019,Mejoramientos forrajeros,70678,Salto,-31.3883,-57.9526
+Salto,Litoral,2019/20,2020,Campo natural,1265577,Salto,-31.3883,-57.9526
+Salto,Litoral,2019/20,2020,Mejoramientos forrajeros,77703,Salto,-31.3883,-57.9526
+Salto,Litoral,2020/21,2021,Campo natural,1266159,Salto,-31.3883,-57.9526
+Salto,Litoral,2020/21,2021,Mejoramientos forrajeros,76647,Salto,-31.3883,-57.9526
+Salto,Litoral,2021/22,2022,Campo natural,1249477,Salto,-31.3883,-57.9526
+Salto,Litoral,2021/22,2022,Mejoramientos forrajeros,77917,Salto,-31.3883,-57.9526
+Salto,Litoral,2022/23,2023,Campo natural,1254246,Salto,-31.3883,-57.9526
+Salto,Litoral,2022/23,2023,Mejoramientos forrajeros,79629,Salto,-31.3883,-57.9526
+Salto,Litoral,2023/24,2024,Campo natural,1240697,Salto,-31.3883,-57.9526
+Salto,Litoral,2023/24,2024,Mejoramientos forrajeros,80261,Salto,-31.3883,-57.9526
+Salto,Litoral,2024/25,2025,Campo natural,1238969,Salto,-31.3883,-57.9526
+Salto,Litoral,2024/25,2025,Mejoramientos forrajeros,81467,Salto,-31.3883,-57.9526
+Artigas,Litoral,2018/19,2019,Campo natural,1072714,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2018/19,2019,Mejoramientos forrajeros,51416,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2019/20,2020,Campo natural,1100296,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2019/20,2020,Mejoramientos forrajeros,54784,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2020/21,2021,Campo natural,1098643,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2020/21,2021,Mejoramientos forrajeros,55667,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2021/22,2022,Campo natural,1073215,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2021/22,2022,Mejoramientos forrajeros,61221,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2022/23,2023,Campo natural,1060439,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2022/23,2023,Mejoramientos forrajeros,66425,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2023/24,2024,Campo natural,1081143,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2023/24,2024,Mejoramientos forrajeros,62234,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2024/25,2025,Campo natural,1071097,Artigas,-30.4035,-56.4671
+Artigas,Litoral,2024/25,2025,Mejoramientos forrajeros,61760,Artigas,-30.4035,-56.4671
+Rivera,Norte,2018/19,2019,Campo natural,656328,Rivera,-30.9036,-55.552
+Rivera,Norte,2018/19,2019,Mejoramientos forrajeros,75921,Rivera,-30.9036,-55.552
+Rivera,Norte,2019/20,2020,Campo natural,642142,Rivera,-30.9036,-55.552
+Rivera,Norte,2019/20,2020,Mejoramientos forrajeros,88846,Rivera,-30.9036,-55.552
+Rivera,Norte,2020/21,2021,Campo natural,645759,Rivera,-30.9036,-55.552
+Rivera,Norte,2020/21,2021,Mejoramientos forrajeros,89471,Rivera,-30.9036,-55.552
+Rivera,Norte,2021/22,2022,Campo natural,628876,Rivera,-30.9036,-55.552
+Rivera,Norte,2021/22,2022,Mejoramientos forrajeros,100596,Rivera,-30.9036,-55.552
+Rivera,Norte,2022/23,2023,Campo natural,626619,Rivera,-30.9036,-55.552
+Rivera,Norte,2022/23,2023,Mejoramientos forrajeros,112828,Rivera,-30.9036,-55.552
+Rivera,Norte,2023/24,2024,Campo natural,637331,Rivera,-30.9036,-55.552
+Rivera,Norte,2023/24,2024,Mejoramientos forrajeros,110594,Rivera,-30.9036,-55.552
+Rivera,Norte,2024/25,2025,Campo natural,627876,Rivera,-30.9036,-55.552
+Rivera,Norte,2024/25,2025,Mejoramientos forrajeros,104399,Rivera,-30.9036,-55.552
+Tacuarembó,Norte,2018/19,2019,Campo natural,1262649,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2018/19,2019,Mejoramientos forrajeros,127197,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2019/20,2020,Campo natural,1234114,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2019/20,2020,Mejoramientos forrajeros,126465,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2020/21,2021,Campo natural,1253894,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2020/21,2021,Mejoramientos forrajeros,129033,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2021/22,2022,Campo natural,1244195,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2021/22,2022,Mejoramientos forrajeros,129095,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2022/23,2023,Campo natural,1242042,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2022/23,2023,Mejoramientos forrajeros,131695,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2023/24,2024,Campo natural,1246922,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2023/24,2024,Mejoramientos forrajeros,119693,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2024/25,2025,Campo natural,1262879,Tacuarembó,-31.7148,-55.9807
+Tacuarembó,Norte,2024/25,2025,Mejoramientos forrajeros,117405,Tacuarembó,-31.7148,-55.9807
+Cerro Largo,Norte,2018/19,2019,Campo natural,1042514,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2018/19,2019,Mejoramientos forrajeros,150353,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2019/20,2020,Campo natural,1022557,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2019/20,2020,Mejoramientos forrajeros,157385,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2020/21,2021,Campo natural,1022210,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2020/21,2021,Mejoramientos forrajeros,154628,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2021/22,2022,Campo natural,1008740,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2021/22,2022,Mejoramientos forrajeros,166219,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2022/23,2023,Campo natural,1000744,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2022/23,2023,Mejoramientos forrajeros,169703,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2023/24,2024,Campo natural,1020193,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2023/24,2024,Mejoramientos forrajeros,157272,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2024/25,2025,Campo natural,1021257,Melo,-32.3678,-54.1665
+Cerro Largo,Norte,2024/25,2025,Mejoramientos forrajeros,156694,Melo,-32.3678,-54.1665
+Durazno,Centro,2018/19,2019,Campo natural,815777,Durazno,-33.3792,-56.5238
+Durazno,Centro,2018/19,2019,Mejoramientos forrajeros,160517,Durazno,-33.3792,-56.5238
+Durazno,Centro,2019/20,2020,Campo natural,801412,Durazno,-33.3792,-56.5238
+Durazno,Centro,2019/20,2020,Mejoramientos forrajeros,167852,Durazno,-33.3792,-56.5238
+Durazno,Centro,2020/21,2021,Campo natural,799765,Durazno,-33.3792,-56.5238
+Durazno,Centro,2020/21,2021,Mejoramientos forrajeros,174943,Durazno,-33.3792,-56.5238
+Durazno,Centro,2021/22,2022,Campo natural,790527,Durazno,-33.3792,-56.5238
+Durazno,Centro,2021/22,2022,Mejoramientos forrajeros,175098,Durazno,-33.3792,-56.5238
+Durazno,Centro,2022/23,2023,Campo natural,777434,Durazno,-33.3792,-56.5238
+Durazno,Centro,2022/23,2023,Mejoramientos forrajeros,183778,Durazno,-33.3792,-56.5238
+Durazno,Centro,2023/24,2024,Campo natural,779675,Durazno,-33.3792,-56.5238
+Durazno,Centro,2023/24,2024,Mejoramientos forrajeros,174635,Durazno,-33.3792,-56.5238
+Durazno,Centro,2024/25,2025,Campo natural,779938,Durazno,-33.3792,-56.5238
+Durazno,Centro,2024/25,2025,Mejoramientos forrajeros,178679,Durazno,-33.3792,-56.5238
+Flores,Centro,2018/19,2019,Campo natural,298071,Trinidad,-33.5159,-56.8982
+Flores,Centro,2018/19,2019,Mejoramientos forrajeros,112372,Trinidad,-33.5159,-56.8982
+Flores,Centro,2019/20,2020,Campo natural,297073,Trinidad,-33.5159,-56.8982
+Flores,Centro,2019/20,2020,Mejoramientos forrajeros,118027,Trinidad,-33.5159,-56.8982
+Flores,Centro,2020/21,2021,Campo natural,299452,Trinidad,-33.5159,-56.8982
+Flores,Centro,2020/21,2021,Mejoramientos forrajeros,115714,Trinidad,-33.5159,-56.8982
+Flores,Centro,2021/22,2022,Campo natural,286372,Trinidad,-33.5159,-56.8982
+Flores,Centro,2021/22,2022,Mejoramientos forrajeros,118758,Trinidad,-33.5159,-56.8982
+Flores,Centro,2022/23,2023,Campo natural,285470,Trinidad,-33.5159,-56.8982
+Flores,Centro,2022/23,2023,Mejoramientos forrajeros,119850,Trinidad,-33.5159,-56.8982
+Flores,Centro,2023/24,2024,Campo natural,293531,Trinidad,-33.5159,-56.8982
+Flores,Centro,2023/24,2024,Mejoramientos forrajeros,108936,Trinidad,-33.5159,-56.8982
+Flores,Centro,2024/25,2025,Campo natural,289975,Trinidad,-33.5159,-56.8982
+Flores,Centro,2024/25,2025,Mejoramientos forrajeros,112621,Trinidad,-33.5159,-56.8982
+Florida,Centro,2018/19,2019,Campo natural,588616,Florida,-34.0991,-56.2163
+Florida,Centro,2018/19,2019,Mejoramientos forrajeros,347748,Florida,-34.0991,-56.2163
+Florida,Centro,2019/20,2020,Campo natural,577947,Florida,-34.0991,-56.2163
+Florida,Centro,2019/20,2020,Mejoramientos forrajeros,354104,Florida,-34.0991,-56.2163
+Florida,Centro,2020/21,2021,Campo natural,590562,Florida,-34.0991,-56.2163
+Florida,Centro,2020/21,2021,Mejoramientos forrajeros,354332,Florida,-34.0991,-56.2163
+Florida,Centro,2021/22,2022,Campo natural,575829,Florida,-34.0991,-56.2163
+Florida,Centro,2021/22,2022,Mejoramientos forrajeros,353968,Florida,-34.0991,-56.2163
+Florida,Centro,2022/23,2023,Campo natural,567217,Florida,-34.0991,-56.2163
+Florida,Centro,2022/23,2023,Mejoramientos forrajeros,348156,Florida,-34.0991,-56.2163
+Florida,Centro,2023/24,2024,Campo natural,589357,Florida,-34.0991,-56.2163
+Florida,Centro,2023/24,2024,Mejoramientos forrajeros,331789,Florida,-34.0991,-56.2163
+Florida,Centro,2024/25,2025,Campo natural,584238,Florida,-34.0991,-56.2163
+Florida,Centro,2024/25,2025,Mejoramientos forrajeros,338342,Florida,-34.0991,-56.2163
+Lavalleja,Centro,2018/19,2019,Campo natural,729532,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2018/19,2019,Mejoramientos forrajeros,128929,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2019/20,2020,Campo natural,716732,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2019/20,2020,Mejoramientos forrajeros,133426,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2020/21,2021,Campo natural,704181,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2020/21,2021,Mejoramientos forrajeros,130746,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2021/22,2022,Campo natural,701242,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2021/22,2022,Mejoramientos forrajeros,139726,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2022/23,2023,Campo natural,688615,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2022/23,2023,Mejoramientos forrajeros,135112,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2023/24,2024,Campo natural,699795,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2023/24,2024,Mejoramientos forrajeros,125615,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2024/25,2025,Campo natural,698272,Minas,-34.3761,-55.2378
+Lavalleja,Centro,2024/25,2025,Mejoramientos forrajeros,131254,Minas,-34.3761,-55.2378
+Maldonado,Este,2018/19,2019,Campo natural,308859,Maldonado,-34.908,-54.9565
+Maldonado,Este,2018/19,2019,Mejoramientos forrajeros,48053,Maldonado,-34.908,-54.9565
+Maldonado,Este,2019/20,2020,Campo natural,306607,Maldonado,-34.908,-54.9565
+Maldonado,Este,2019/20,2020,Mejoramientos forrajeros,52481,Maldonado,-34.908,-54.9565
+Maldonado,Este,2020/21,2021,Campo natural,301521,Maldonado,-34.908,-54.9565
+Maldonado,Este,2020/21,2021,Mejoramientos forrajeros,53422,Maldonado,-34.908,-54.9565
+Maldonado,Este,2021/22,2022,Campo natural,298850,Maldonado,-34.908,-54.9565
+Maldonado,Este,2021/22,2022,Mejoramientos forrajeros,51591,Maldonado,-34.908,-54.9565
+Maldonado,Este,2022/23,2023,Campo natural,289697,Maldonado,-34.908,-54.9565
+Maldonado,Este,2022/23,2023,Mejoramientos forrajeros,52118,Maldonado,-34.908,-54.9565
+Maldonado,Este,2023/24,2024,Campo natural,286910,Maldonado,-34.908,-54.9565
+Maldonado,Este,2023/24,2024,Mejoramientos forrajeros,52001,Maldonado,-34.908,-54.9565
+Maldonado,Este,2024/25,2025,Campo natural,295189,Maldonado,-34.908,-54.9565
+Maldonado,Este,2024/25,2025,Mejoramientos forrajeros,49288,Maldonado,-34.908,-54.9565
+Rocha,Este,2018/19,2019,Campo natural,683739,Rocha,-34.48,-54.3342
+Rocha,Este,2018/19,2019,Mejoramientos forrajeros,198901,Rocha,-34.48,-54.3342
+Rocha,Este,2019/20,2020,Campo natural,671031,Rocha,-34.48,-54.3342
+Rocha,Este,2019/20,2020,Mejoramientos forrajeros,199552,Rocha,-34.48,-54.3342
+Rocha,Este,2020/21,2021,Campo natural,657293,Rocha,-34.48,-54.3342
+Rocha,Este,2020/21,2021,Mejoramientos forrajeros,205070,Rocha,-34.48,-54.3342
+Rocha,Este,2021/22,2022,Campo natural,657971,Rocha,-34.48,-54.3342
+Rocha,Este,2021/22,2022,Mejoramientos forrajeros,206462,Rocha,-34.48,-54.3342
+Rocha,Este,2022/23,2023,Campo natural,653518,Rocha,-34.48,-54.3342
+Rocha,Este,2022/23,2023,Mejoramientos forrajeros,201014,Rocha,-34.48,-54.3342
+Rocha,Este,2023/24,2024,Campo natural,669500,Rocha,-34.48,-54.3342
+Rocha,Este,2023/24,2024,Mejoramientos forrajeros,193730,Rocha,-34.48,-54.3342
+Rocha,Este,2024/25,2025,Campo natural,704387,Rocha,-34.48,-54.3342
+Rocha,Este,2024/25,2025,Mejoramientos forrajeros,183779,Rocha,-34.48,-54.3342
+Treinta y Tres,Este,2018/19,2019,Campo natural,700527,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2018/19,2019,Mejoramientos forrajeros,117271,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2019/20,2020,Campo natural,690975,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2019/20,2020,Mejoramientos forrajeros,123832,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2020/21,2021,Campo natural,692363,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2020/21,2021,Mejoramientos forrajeros,123297,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2021/22,2022,Campo natural,675514,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2021/22,2022,Mejoramientos forrajeros,125048,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2022/23,2023,Campo natural,678115,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2022/23,2023,Mejoramientos forrajeros,133600,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2023/24,2024,Campo natural,663023,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2023/24,2024,Mejoramientos forrajeros,134796,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2024/25,2025,Campo natural,665900,Treinta y Tres,-33.2321,-54.385
+Treinta y Tres,Este,2024/25,2025,Mejoramientos forrajeros,122408,Treinta y Tres,-33.2321,-54.385
