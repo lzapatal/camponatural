@@ -190,8 +190,27 @@ server <- function(input, output, session) {
       labs(title = input$titulo, x = paste("%", input$tipo), y = NULL) +
       TEMA_GRAFICO
   })
-  
-}
+    output$evolucion <- renderPlotly({
+      plot_ly(datos(), x = ~anio, y = ~porcentaje, color = ~departamento,
+              type = "scatter", mode = "lines+markers",
+              text = ~departamento,
+              hovertemplate = "%{text}<br>Año: %{x}<br>%{y} %<extra></extra>") |>
+        layout(xaxis = list(title = "Año"),
+               yaxis = list(title = paste("%", input$tipo)))
+    })
+    output$mapa <- renderLeaflet({
+      d <- ultimo()
+      colores <- colorNumeric(PALETA_MAPAS, domain = d$porcentaje)
+      
+      leaflet(d) |>
+        addProviderTiles(FONDO_MAPA) |>
+        addCircleMarkers(lng = ~longitud, lat = ~latitud,
+                         radius = 12, color = ~colores(porcentaje),
+                         fillOpacity = 0.9, stroke = FALSE,
+                         label = ~paste0(departamento, ": ", porcentaje, " %")) |>
+        addLegend(pal = colores, values = ~porcentaje, title = "%")
+    })
+  }
 
 
 ################################################################################
