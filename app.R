@@ -30,7 +30,7 @@ DEPARTAMENTOS_MULTIPLES <- TRUE
 
 
 ALTO_GRAFICO <- "500px"
-USAR_BOTON <- TRUE
+USAR_BOTON <- FALSE
 TEMA_GRAFICO <- theme_classic(base_size = 13)
 
 
@@ -76,7 +76,7 @@ OPCIONES_TABLAS <- list(
 
 options(scipen = 999)
 
-options(shiny.sanitize.errors = FALSE)
+options(shiny.sanitize.errors = TRUE)
 
 
 
@@ -226,3 +226,5 @@ server <- function(input, output, session) {
 ################################################################################
 # ARRANCAR LA APP
 shinyApp(ui = ui, server = server)
+
+
