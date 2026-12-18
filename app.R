@@ -157,191 +157,42 @@ ui <- page_navbar(
 # SERVIDOR (SERVER)
 
 
+
 server <- function(input, output, session) {
   
-  # ---- Los datos filtrados (Clase 5) ----------------------------------------
-  
-  datos_filtrados <- reactive({
-    req(input$region)
-    d <- elecciones[elecciones$region %in% input$region &
-                      elecciones$participacion_pct >= input$participacion, ]
-    req(nrow(d) > 0)
-    d
+  datos <- reactive({
+    req(input$depto)
+    pastoreo[pastoreo$departamento %in% input$depto &
+               pastoreo$tipo_superficie == input$tipo &
+               pastoreo$anio >= input$anios[1] &
+               pastoreo$anio <= input$anios[2], ]
   })
-  
-  datos_con_boton <- eventReactive(input$aplicar, {
-    datos_filtrados()
-  }, ignoreNULL = FALSE)
-  
-  if (USAR_BOTON) {
-    datos <- datos_con_boton
-  } else {
-    datos <- datos_filtrados
-  }
-  
-  # Los locales y el censo de los departamentos que quedaron en datos().
-  # Así los filtros de la barra también mueven las tablas y los mapas.
-  locales_filtrados <- reactive({
-    locales[locales$DepartamentoNombre %in% datos()$departamento, ]
-  })
-  
-  censo_filtrado <- reactive({
-    censo[censo$departamento %in% datos()$departamento, ]
-  })
-  
-  # ---- Resumen ------------------------------------------------------------------
   
   output$n_deptos <- renderText({
-    nrow(datos())
+    length(unique(datos()$departamento))
+  })
+  ultimo <- reactive({
+    d <- datos()
+    d[d$anio == max(d$anio), ]
   })
   
-  output$habilitados <- renderText({
-    format(sum(datos()$habilitados), big.mark = ".", decimal.mark = ",")
+  output$hectareas <- renderText({
+    format(sum(ultimo()$superficie_ha), big.mark = ".", decimal.mark = ",")
   })
   
-  output$emitidos <- renderText({
-    format(sum(datos()$emitidos), big.mark = ".", decimal.mark = ",")
+  output$pct_promedio <- renderText({
+    paste0(round(mean(ultimo()$porcentaje), 1), " %")
   })
-  
-  output$grafico <- renderPlot({
-    ggplot(datos(), aes(x = emitidos, y = reorder(departamento, emitidos))) +
+    output$grafico <- renderPlot({
+    ggplot(ultimo(), aes(x = porcentaje,
+                         y = reorder(departamento, porcentaje))) +
       geom_col(fill = COLOR_PRINCIPAL) +
-      labs(title = input$titulo, x = "Votos emitidos", y = NULL) +
+      labs(title = input$titulo, x = paste("%", input$tipo), y = NULL) +
       TEMA_GRAFICO
-  })
-  
-  # ---- Panel de gráficos -----------------------------------------------------
-  
-  # 1) Dispersión con plotly (Clase 6).
-  output$dispersion <- renderPlotly({
-    g <- ggplot(datos(), aes(x = participacion_pct, y = pct_frente_amplio,
-                             colour = region, text = departamento)) +
-      geom_point(size = 3) +
-      scale_colour_brewer(palette = PALETA_REGIONES) +
-      labs(x = "Participación (%)", y = "Votos al Frente Amplio (%)", colour = "Región") +
-      TEMA_GRAFICO
-    ggplotly(g, tooltip = "text")
-  })
-  
-  # 2) Barras coloreadas por el lema que ganó en cada departamento.
-  output$g_ganador <- renderPlot({
-    ggplot(datos(), aes(x = pct_ganador, y = reorder(departamento, pct_ganador),
-                        fill = lema_ganador)) +
-      geom_col() +
-      scale_fill_manual(values = COLORES_LEMAS) +
-      labs(x = "% del lema ganador", y = NULL, fill = NULL) +
-      TEMA_GRAFICO
-  })
-  
-  # 3) Un punto por departamento con el SÍ a cada plebiscito.
-  output$g_plebiscitos <- renderPlot({
-    ggplot(datos(), aes(x = pct_si_art11, y = pct_si_art67, colour = region)) +
-      geom_point(size = 3) +
-      scale_colour_brewer(palette = PALETA_REGIONES) +
-      labs(x = "SÍ al Art. 11 (%)", y = "SÍ al Art. 67 (%)", colour = "Región") +
-      TEMA_GRAFICO
-  })
-  
-  # 4) Barras de participación.
-  output$g_participacion <- renderPlot({
-    ggplot(datos(), aes(x = participacion_pct, y = reorder(departamento, participacion_pct))) +
-      geom_col(fill = COLOR_SECUNDARIO) +
-      coord_cartesian(xlim = c(85, 93)) +   # empieza en 85 para que se vean las diferencias
-      labs(x = "Participación (%)", y = NULL) +
-      TEMA_GRAFICO
-  })
-  
-  # ---- Panel de tablas (DT, nuevo) ---------------------------------------------
-  # En la app se puede buscar, ordenar haciendo clic en una columna y pasar
-  # de página. rownames = FALSE saca la columna de números de fila.
-  
-  # 1) Por departamento.
-  output$tabla <- renderDT({
-    d <- datos()[, c("departamento", "region", "habilitados", "emitidos", "participacion_pct")]
-    datatable(d, rownames = FALSE, options = OPCIONES_TABLAS)
-  })
-  
-  # 2) Por región. aggregate() suma las columnas para cada región.
-  output$t_regiones <- renderDT({
-    r <- aggregate(cbind(habilitados, emitidos) ~ region, data = datos(), FUN = sum)
-    datatable(r, rownames = FALSE, options = OPCIONES_TABLAS)
-  })
-  
-  # 3) Locales de votación.
-  output$t_locales <- renderDT({
-    l <- locales_filtrados()[, c("DepartamentoNombre", "Localidad", "NombreLocal",
-                                 "TotalHabilitados", "LemaGanador")]
-    datatable(l, rownames = FALSE, options = OPCIONES_TABLAS)
-  })
-  
-  # 4) Censo.
-  output$t_censo <- renderDT({
-    p <- censo_filtrado()[, c("departamento", "poblacion_2011", "poblacion_2023", "variacion_pct")]
-    datatable(p, rownames = FALSE, options = OPCIONES_TABLAS)
-  })
-  
-  # ---- Panel de mapas (leaflet, nuevo) ---------------------------------------
-  # Un mapa de leaflet también se arma por partes, unidas con |>
-  #   leaflet(datos)              los datos
-  #   leafletOptions(scrollWheelZoom = FALSE)  la rueda del mouse no hace zoom,
-  #                               así la página baja sin mover el mapa. El zoom
-  #                               queda en los botones + y -.
-  #   addProviderTiles()          el fondo (calles, satélite...)
-  #   addCircleMarkers()          un círculo por local, en Longitud y Latitud
-  #   addLegend()                 la leyenda
-  # El ~ delante de un nombre (~Latitud) quiere decir "la columna Latitud".
-  # colorFactor() y colorNumeric() arman la escala de colores.
-  
-  # 1) Lema ganador. colorFactor() da un color a cada categoría.
-  output$m_ganador <- renderLeaflet({
-    l <- locales_filtrados()
-    colores <- colorFactor(COLORES_LEMAS, levels = names(COLORES_LEMAS))
-    leaflet(l, options = leafletOptions(scrollWheelZoom = FALSE)) |>
-      addProviderTiles(FONDO_MAPA) |>
-      addCircleMarkers(lng = ~Longitud, lat = ~Latitud, label = ~NombreLocal,
-                       color = ~colores(LemaGanador), radius = TAMANO_PUNTOS,
-                       stroke = FALSE, fillOpacity = 0.8) |>
-      addLegend(pal = colores, values = names(COLORES_LEMAS), title = "Lema ganador")
-  })
-  
-  # 2) % Frente Amplio. colorNumeric() va de claro (poco) a oscuro (mucho).
-  # domain son los valores que cubre la escala, del mínimo al máximo de la columna.
-  output$m_fa <- renderLeaflet({
-    l <- locales_filtrados()
-    colores <- colorNumeric(PALETA_MAPAS, domain = l$Pct_Frente_Amplio)
-    leaflet(l, options = leafletOptions(scrollWheelZoom = FALSE)) |>
-      addProviderTiles(FONDO_MAPA) |>
-      addCircleMarkers(lng = ~Longitud, lat = ~Latitud, label = ~NombreLocal,
-                       color = ~colores(Pct_Frente_Amplio), radius = TAMANO_PUNTOS,
-                       stroke = FALSE, fillOpacity = 0.8) |>
-      addLegend(pal = colores, values = ~Pct_Frente_Amplio, title = "% FA")
-  })
-  
-  # 3) % Partido Nacional. Igual que el anterior, cambia la columna.
-  output$m_pn <- renderLeaflet({
-    l <- locales_filtrados()
-    colores <- colorNumeric(PALETA_MAPAS, domain = l$Pct_Partido_Nacional)
-    leaflet(l, options = leafletOptions(scrollWheelZoom = FALSE)) |>
-      addProviderTiles(FONDO_MAPA) |>
-      addCircleMarkers(lng = ~Longitud, lat = ~Latitud, label = ~NombreLocal,
-                       color = ~colores(Pct_Partido_Nacional), radius = TAMANO_PUNTOS,
-                       stroke = FALSE, fillOpacity = 0.8) |>
-      addLegend(pal = colores, values = ~Pct_Partido_Nacional, title = "% PN")
-  })
-  
-  # 4) SÍ al Art. 11. Igual, cambia la columna.
-  output$m_art11 <- renderLeaflet({
-    l <- locales_filtrados()
-    colores <- colorNumeric(PALETA_MAPAS, domain = l$PctSiArt11)
-    leaflet(l, options = leafletOptions(scrollWheelZoom = FALSE)) |>
-      addProviderTiles(FONDO_MAPA) |>
-      addCircleMarkers(lng = ~Longitud, lat = ~Latitud, label = ~NombreLocal,
-                       color = ~colores(PctSiArt11), radius = TAMANO_PUNTOS,
-                       stroke = FALSE, fillOpacity = 0.8) |>
-      addLegend(pal = colores, values = ~PctSiArt11, title = "% SÍ")
   })
   
 }
+
 
 ################################################################################
 # ARRANCAR LA APP
