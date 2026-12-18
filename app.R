@@ -210,6 +210,16 @@ server <- function(input, output, session) {
                          label = ~paste0(departamento, ": ", porcentaje, " %")) |>
         addLegend(pal = colores, values = ~porcentaje, title = "%")
     })
+    output$tabla <- renderDT({
+      d <- datos()
+      d <- d[order(d$anio, d$departamento),
+             c("departamento", "anio_agricola", "tipo_superficie",
+               "superficie_ha", "porcentaje")]
+      
+      datatable(d, options = OPCIONES_TABLAS, rownames = FALSE,
+                colnames = c("Departamento", "Año agrícola", "Tipo",
+                             "Hectáreas", "%"))
+    })
   }
 
 
